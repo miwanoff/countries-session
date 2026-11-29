@@ -11,9 +11,8 @@
     <header>
         <nav>
             <ul>
-                <li><a href="">Lorem, ipsum.</a></li>
-                <li><a href="">Ullam, mollitia.</a></li>
-                <li><a href="">Architecto, obcaecati?</a></li>
+                <li><a href="./index.php">Home</a></li>
+
             </ul>
         </nav>
     </header>
