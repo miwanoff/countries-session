@@ -1,10 +1,11 @@
 <?php
 require_once "functions.php";
-if (isset($_SESSION['authorized']) && isset($_GET['login']) && $_GET['login'] == "admin") {
+
+$login = $_SESSION['login'];
+if (!empty($_SESSION['authorized']) && check_admin($login)) {
 
     include "db.php";
-    include "header.php";
-    $login = $_GET['login'];
+    include "header.php";  
     echo "<h2>Secret info for $login</h2>";
     include "footer.php";
 } else {

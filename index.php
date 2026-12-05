@@ -13,10 +13,11 @@ if (! $autorized) {
     echo "<a href='login.php'>Sign in</a>";
     //echo "<a href='registration.php'>Sign up</a>";
 } else {
-    echo "Hello, {$_SESSION['login']} ";
-    // if (check_admin($login, $password)) {
-    //     echo "<a href='secret-info.php?login=$login'>Захищена інформація</a>";
-    // }
+    $login = $_SESSION['login'];
+    echo "Hello, $login";
+    if (check_admin($login)) {
+        echo "<a href='secret-info.php'>Захищена інформація</a>";
+    }
     echo "<a href='logout.php'>Logout</a>";
 }
 

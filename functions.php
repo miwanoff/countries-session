@@ -15,10 +15,10 @@ function check_autorize($log, $pass)
 //     echo "No";
 // }
 
-function check_admin($log, $pass)  {
+function check_admin($log)  {
     global $users;
     //echo $users[$log]['role'];
-    return check_autorize($log, $pass) && $users[$log]['role'] == 'admin';
+    return isset($users[$log]) && $users[$log]['role'] == 'admin';
 }
 
 // if (check_admin('alex', 'admin2233')) {

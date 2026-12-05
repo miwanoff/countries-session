@@ -5,12 +5,12 @@
 // ];
 
 $users = [
-    'admin' => ['pass' => 'admin123', 'role' => 'admin'],
-    'userArtur' => ['pass' => 'user333', 'role' => 'user'],
-    'artem555' => ['login', 'pass' => 'qwerty44', 'role' => 'user'],
-    'alex' => ['pass' => 'admin2233', 'role' => 'admin'],
-    'vanya' => ['pass' => 'qwerty455', 'role' => 'user'],
-    'rodger' => ['pass' => 'qwerty311', 'role' => 'admin'],
+    'admin' => ['pass' => 'admin*123', 'role' => 'admin'],
+    'Artur' => ['pass' => 'user*333', 'role' => 'user'],
+    'artem555' => ['login', 'pass' => 'qwerty*44', 'role' => 'user'],
+    'alex' => ['pass' => 'admin*2233', 'role' => 'admin'],
+    'vanya' => ['pass' => 'qwerty*455', 'role' => 'user'],
+    'rodger' => ['pass' => 'qwerty*311', 'role' => 'admin'],
 ];
 
 $countries = [
