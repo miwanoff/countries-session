@@ -4,14 +4,22 @@
 //     "admin" => "admin",
 // ];
 
-$users = [
-    'admin' => ['pass' => 'admin*123', 'role' => 'admin'],
-    'Artur' => ['pass' => 'user*333', 'role' => 'user'],
-    'artem555' => ['login', 'pass' => 'qwerty*44', 'role' => 'user'],
-    'alex' => ['pass' => 'admin*2233', 'role' => 'admin'],
-    'vanya' => ['pass' => 'qwerty*455', 'role' => 'user'],
-    'rodger' => ['pass' => 'qwerty*311', 'role' => 'admin'],
-];
+// $users = [
+//     'admin' => ['pass' => 'admin*123', 'role' => 'admin'],
+//     'Artur' => ['pass' => 'user*333', 'role' => 'user'],
+//     'artem555' => ['login', 'pass' => 'qwerty*44', 'role' => 'user'],
+//     'alex' => ['pass' => 'admin*2233', 'role' => 'admin'],
+//     'vanya' => ['pass' => 'qwerty*455', 'role' => 'user'],
+//     'rodger' => ['pass' => 'qwerty*311', 'role' => 'admin'],
+// ];
+
+// $users = [
+//     'admin' => ['pass' => 'admin*123', 'role' => 'admin'],
+//     'Artur' => ['pass' => 'user*333', 'role' => 'user'],
+// ];
+
+// $users_ser = serialize($users);
+// echo $users_ser;
 
 $countries = [
     [
