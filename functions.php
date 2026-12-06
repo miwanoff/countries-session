@@ -4,7 +4,7 @@ session_start();
 require_once "db.php";
 
 function check_autorize($log, $pass) 
-{
+{ 
     // global $users;
     $users = get_users();
     return array_key_exists($log, $users) && $pass == $users[$log]['pass'];
@@ -15,6 +15,11 @@ function check_autorize($log, $pass)
 // } else {
 //     echo "No";
 // }
+function check_log($login) 
+{
+    $users = get_users();
+    return array_key_exists($login, $users);
+}
 
 function check_admin($log) 
 { 
@@ -29,6 +34,29 @@ function check_admin($log)
 // } else {
 //     echo "No";
 // }
+
+function add_user($login, $password) 
+{
+    if ($login === '' || $password === '') {
+        return false;
+    }
+    $users = get_users();
+    if (check_log($login)) {
+        return false;
+    }
+    $users[$login] = ["pass" => $password, 'role' => 'user'];
+    if (! update_users($users)) {
+        return false;
+    }
+    $_SESSION['authorized'] = 1; 
+    $_SESSION['login']      = $login;
+}
+
+function update_users($users) 
+{
+    $su = serialize($users);
+    return file_put_contents("db.txt", $su, LOCK_EX) !== false;
+}
 
 function capital($a, $b) 
 { // функция, определяющая способ сортировки (по названию столицы)
